@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="fr-CA">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Veille Douce | Services a domicile pour aines</title>
+  <meta name="description" content="Veille Douce offre des services humains, ecologiques et fiables pour accompagner les aines a domicile dans la region de la Capitale-Nationale.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Public+Sans:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#accueil">Veille Douce</a>
+      <nav>
+        <a href="#services">Services</a>
+        <a href="#tarifs">Tarifs</a>
+        <a href="#apropos">A propos</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <select id="lang-toggle" class="lang-toggle">
+        <option value="fr">FR</option>
+        <option value="en">EN</option>
+      </select>
+    </div>
+  </header>
+
+  <main id="accueil">
+    <section class="hero container reveal">
+      <p class="eyebrow">Capitale-Nationale</p>
+      <h1>Un accompagnement humain et fiable pour bien vieillir chez soi.</h1>
+      <p class="lead">
+        Veille Douce soutient les aines et leurs familles avec une approche chaleureuse, ecologique
+        et professionnelle: entretien menager, veille de bien-etre, courses et accompagnement.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#contact">Demander une evaluation gratuite</a>
+        <a class="btn btn-ghost" href="#services">Voir les services</a>
+      </div>
+    </section>
+
+    <section id="services" class="section container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Nos services</p>
+        <h2>Des interventions personnalisees, adaptees au rythme de chaque ainee et aine.</h2>
+      </div>
+      <div class="grid services-grid">
+        <article class="card reveal">
+          <h3>Entretien menager ecologique</h3>
+          <p>Produits menagers biodagradables et sans substances agressives.</p>
+        </article>
+        <article class="card reveal">
+          <h3>Veille de bien-etre</h3>
+          <p>Presences regulieres, routines securitaires et rapports aux proches.</p>
+        </article>
+        <article class="card reveal">
+          <h3>Courses et ordonnances</h3>
+          <p>Gestion des achats essentiels et coordination avec les pharmacies.</p>
+        </article>
+        <article class="card reveal">
+          <h3>Accompagnement</h3>
+          <p>Sorties, rendez-vous et soutien relationnel pour reduire l'isolement.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="tarifs" class="section accent-section">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Tarification</p>
+          <h2>Un prix clair et juste pour un service de qualite.</h2>
+        </div>
+        <div class="pricing reveal">
+          <div class="price-card">
+            <p class="price-label">Tarif horaire</p>
+            <p class="price">35 $ / h</p>
+            <ul>
+              <li>Facturation mensuelle</li>
+              <li>Delai de paiement 15 jours</li>
+              <li>Intervenant attitre selon disponibilite</li>
+            </ul>
+          </div>
+          <div class="price-note">
+            <p>
+              Une visite d'evaluation gratuite permet de definir un plan de service sur mesure
+              selon vos besoins et votre budget.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="apropos" class="section container">
+      <div class="about reveal">
+        <p class="eyebrow">Direction</p>
+        <h2>Une entreprise dirigee par un proprietaire unique.</h2>
+        <p>
+          Veille Douce est detenue et dirigee a 100 % par Enock Fotazou Seguy.
+          L'entreprise s'appuie sur une vision simple: offrir des services a domicile fiables,
+          humains et respectueux de la dignite des personnes agees.
+        </p>
+      </div>
+    </section>
+
+    <section id="contact" class="section container">
+      <div class="contact reveal">
+        <div>
+          <p class="eyebrow">Contacid="contact-form" onsubmit="handleContactForm(event)">
+          <label for="nom">Nom</label>
+          <input id="nom" name="nom" type="text" placeholder="Votre nom" required>
+
+          <label for="tel">Telephone</label>
+          <input id="tel" name="tel" type="tel" placeholder="Votre numero" required>
+
+          <label for="message">Besoin</label>
+          <textarea id="message" name="message" rows="4" placeholder="Decrivez votre besoin"></textarea>
+
+          <button class="btn btn-primary" id="btn-contact" type="submit">Envoyer sur WhatsApp
+          <label for="message">Besoin</label>
+          <textarea id="message" name="message" rows="4" placeholder="Decrivez votre besoin"></textarea>
+
+          <button class="btn btn-primary" id="btn-contact" type="submit">Envoyer la demande</button>
+          <p class="form-feedback" id="form-feedback" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <p>Veille Douce - Services a domicile pour aines</p>
+      <p>Capitale-Nationale, Quebec</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
